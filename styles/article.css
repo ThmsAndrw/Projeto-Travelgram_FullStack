@@ -3,6 +3,8 @@ article {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font: var(--text-md);
+  color: var(--text-color-secondary)
 }
 
 #profile {
@@ -14,18 +16,13 @@ article {
   width: 384px;
 }
 
-#profile h1{
+#profile h1 {
   font: var(--text-lg);
   color: var(--text-color-primary);
   margin-bottom: 8px;
 }
 
-#profile p{
-  font: var(--text-md);
-  color: var(--text-color-secondary)
-}
-
-#info{
+#info {
   list-style: none;
   display: flex;
   flex-direction: column;
@@ -33,7 +30,7 @@ article {
   width: 280px;
 }
 
-#info li{
+#info li {
   display: flex;
   align-items: center;
   gap: 8px;

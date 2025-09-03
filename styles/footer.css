@@ -1,0 +1,16 @@
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 24px;
+  align-items: center;
+  font: 14px/150%;
+}
+
+footer>div {
+  display: flex;
+  gap: 16px;
+}
+
+footer>div span{
+  margin: 4px;
+}

@@ -20,8 +20,23 @@
   --text-sm: 12px/170% var(--font-family);
 
   color: var(--text-color_secondary);
+  font-family: Poppins, sans-serif;
 }
 
 body{
   background-color: var(--background-color);
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover{
+  color: var(--brand-color);
+  text-decoration: underline;
+}
+
+.bg-surface-color{
+  background-color: var(--surface-color);
 }
